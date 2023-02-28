@@ -1,0 +1,30 @@
+==Installation==
+1. Initail Nuxt3 Project
+ npx nuxi init <project-name>
+ cd <project-name>
+
+2. Install Nuxt dependency
+ npm install
+*If found error `Cannot find type definition file for 'node'.
+ npm install --save-dev @types/node`
+then restart VS Code
+
+3. Install Tailwind CSS
+Install tailwindcss and its peer dependencies via npm, and then run the init command to generate a tailwind.config.js file.
+ npm install -D tailwindcss postcss autoprefixer
+ npx tailwindcss init
+*npm install -D or npm install --save-dev //short and full command
+
+4. Add Tailwind to your PostCSS configuration
+Add tailwindcss and autoprefixer to the postcss.plugins object in your nuxt.config.js file.
+ // https://nuxt.com/docs/api/configuration/nuxt-config
+ export default defineNuxtConfig({
+  postcss: {
+    plugins: {
+      tailwindcss: {},
+      autoprefixer: {},
+    },
+  },
+ })
+
+Reference: https://tailwindcss.com/docs/guides/nuxtjs#3
