@@ -1,4 +1,3 @@
-==Installation==
 1. Initail Nuxt3 Project
  npx nuxi init <project-name>
  cd <project-name>
