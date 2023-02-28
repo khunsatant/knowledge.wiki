@@ -7,7 +7,7 @@
 
  `npm install`
 
-2.1 If found error `Cannot find type definition file for 'node'.`
+ **If found error `Cannot find type definition file for 'node'.`
 
 `npm install --save-dev @types/node` 
 
