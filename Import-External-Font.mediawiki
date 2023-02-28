@@ -1,6 +1,18 @@
 *main.css
  @import url('https://fonts.googleapis.com/css2?family=Shantell+Sans&display=swap');
-
+ 
  @tailwind base;
  @tailwind components;
  @tailwind utilities;
+
+*tailwind.config.js
+ /** @type {import('tailwindcss').Config} */
+ module.exports = {
+    theme: {
+        extend: {
+            "fontFamily": {
+                "shantell": "Shantell Sans"
+            }
+        },
+    },
+ }
