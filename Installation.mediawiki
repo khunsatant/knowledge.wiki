@@ -63,11 +63,14 @@ Add your newly-created ./assets/css/main.css to the css array in your nuxt.confi
   },
  })
 
-8.Start your build process
+8. Install UI Components (almost example use this!)
+ npm install @headlessui/vue @heroicons/vue
+
+9. Start your build process
 Run your build process with npm run dev.
  npm run dev
 
-9. Start using Tailwind in your project
+10. Start using Tailwind in your project
 Start using Tailwind’s utility classes to style your content. (app.vue)
  <template>
   <h1 class="text-3xl font-bold underline">
